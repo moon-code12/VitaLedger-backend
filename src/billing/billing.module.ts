@@ -1,0 +1,111 @@
+import { Module } from '@nestjs/common';
+import { TypeOrmModule } from '@nestjs/typeorm';
+import { AuditModule } from '../common/audit/audit.module';
+
+import {
+  MedicalCode,
+  Insurance,
+  InsuranceVerification,
+  Billing,
+  BillingLineItem,
+  InsuranceClaim,
+  Payment,
+  ClaimDenial,
+  ClaimAppeal,
+  RevenueReport,
+  Remittance,
+  BillingDispute,
+  SubscriptionPlan,
+  PatientSubscription,
+} from './entities';
+
+import {
+  MedicalCodeService,
+  InsuranceService,
+  BillingService,
+  ClaimService,
+  PaymentService,
+  DenialService,
+  ReportService,
+  InvoicePdfService,
+  RemittanceService,
+  DisputeService,
+  SubscriptionService,
+} from './services';
+
+import {
+  MedicalCodeController,
+  InsuranceController,
+  BillingController,
+  ClaimController,
+  PaymentController,
+  DenialController,
+  AppealController,
+  ReportController,
+  RemittanceController,
+  DisputeController,
+  SubscriptionController,
+} from './controllers';
+
+@Module({
+  imports: [
+    AuditModule,
+    TypeOrmModule.forFeature([
+      MedicalCode,
+      Insurance,
+      InsuranceVerification,
+      Billing,
+      BillingLineItem,
+      InsuranceClaim,
+      Payment,
+      ClaimDenial,
+      ClaimAppeal,
+      RevenueReport,
+      Remittance,
+      BillingDispute,
+      SubscriptionPlan,
+      PatientSubscription,
+    ]),
+    AuthModule,
+  ],
+  controllers: [
+    MedicalCodeController,
+    InsuranceController,
+    BillingController,
+    ClaimController,
+    PaymentController,
+    DenialController,
+    AppealController,
+    ReportController,
+    RemittanceController,
+    DisputeController,
+    SubscriptionController,
+  ],
+  providers: [
+    MedicalCodeService,
+    InsuranceService,
+    BillingService,
+    ClaimService,
+    PaymentService,
+    DenialService,
+    ReportService,
+    InvoicePdfService,
+    RemittanceService,
+    DisputeService,
+    SubscriptionService,
+  ],
+  exports: [
+    MedicalCodeService,
+    InsuranceService,
+    BillingService,
+    ClaimService,
+    PaymentService,
+    DenialService,
+    ReportService,
+    InvoicePdfService,
+    RemittanceService,
+    DisputeService,
+    SubscriptionService,
+  ],
+})
+export class BillingModule { }

@@ -1,0 +1,71 @@
+{
+  "name": "@vitaledger/sdk",
+  "version": "1.0.0",
+  "description": "Auto-generated TypeScript SDK for VitaLedger Healthcare API",
+  "author": "VitaLedger Team",
+  "license": "ISC",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./models": {
+      "import": "./dist/models/index.js",
+      "require": "./dist/models/index.js",
+      "types": "./dist/models/index.d.ts"
+    },
+    "./apis": {
+      "import": "./dist/apis/index.js",
+      "require": "./dist/apis/index.js",
+      "types": "./dist/apis/index.d.ts"
+    },
+    "./graphql": {
+      "import": "./dist/graphql/index.js",
+      "require": "./dist/graphql/index.js",
+      "types": "./dist/graphql/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prepack": "npm run build",
+    "test": "echo \"No SDK tests configured.\""
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "axios": "^1.x"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moon-code12/VitaLedger-backend.git",
+    "directory": "packages/sdk"
+  },
+  "keywords": [
+    "vitaledger",
+    "healthcare",
+    "api",
+    "client",
+    "sdk",
+    "typescript",
+    "axios",
+    "blockchain"
+  ],
+  "bugs": {
+    "url": "https://github.com/moon-code12/VitaLedger-backend/issues"
+  },
+  "homepage": "https://github.com/moon-code12/VitaLedger-backend/tree/main/packages/sdk#readme"
+}

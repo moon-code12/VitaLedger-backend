@@ -1,0 +1,124 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Build
+/dist
+/build
+src/**/*.js
+src/**/*.js.map
+.todo
+test.txt
+
+# Testing
+/coverage
+
+# Environment
+.env
+.env.local
+.env.docker
+.env.development.local
+.env.test.local
+.env.production.local
+/test/.env.test
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IDE - Other
+.idea/
+*.swp
+*.swo
+*.iml
+
+# GitHub
+.github/*.zip
+.github/*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Uploads and Storage
+/uploads
+/storage
+/temp
+
+# Database
+*.sqlite
+*.db
+*.db-journal
+
+# Prevent accidental OS-level copy directories (macOS creates "name copy")
+migrations copy/
+
+# Secrets and Keys
+secrets/
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+
+# Benchmark and Performance Reports
+benchmark-*.txt
+explain-*.txt
+performance-report-*.json
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Lock files
+yarn.lock
+
+# TypeScript
+*.tsbuildinfo
+
+# Cache
+.cache
+.eslintcache
+.npm
+.yarn
+.pnpm-cache/
+.pnpm-store/
+
+# Docker
+docker-compose.override.yml
+
+# Local configuration
+.env.*.local
+config.local.json
+backup_*.sql
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+.agent/
+.agents/
+skills-lock.json
+/src/auto-generate-typescript-client-sdk-from-openapi-spec/mnt/user-data/outputs/vitaledger/
+
+issue.md
+vrickish.md
+somzilla.md
+
+# PR draft files — keep these on GitHub, not in the tree
+PR_DESCRIPTION*.md
