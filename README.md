@@ -1,6 +1,8 @@
-# Handsoff
+# VitaLedger backend
 
-Handsoff is a NestJS backend for clinical operations: patient records, appointments, pharmacy, laboratory, analytics, and integrations.
+The default `build`, `start`, and `test:submission` commands target the focused VitaLedger demo API in `src/submission`. The inherited NestJS services remain available as legacy source and are not part of the verified submission runtime. See [SUBMISSION_SCOPE.md](./SUBMISSION_SCOPE.md) for the supported API scope.
+
+The demo API uses in-memory storage for deterministic demos and does not provide production-grade authentication or clinical data protection. Do not use it with real patient data.
 
 ## Getting started
 ## Table of Contents
